@@ -1,3 +1,17 @@
+2026-12-12, Version 8.0.6
+=========================
+
+ * chore: lock file maintenance (renovate[bot])
+
+ * chore: update commitlint monorepo to ^21.3.0 (renovate[bot])
+
+ * chore: update github/codeql-action action to v4.39.5 (renovate[bot])
+
+ * chore: update github/codeql-action action to v4.39.4 (renovate[bot])
+
+ * chore: update dependency loopback-datasource-juggler to ^7.0.5 (renovate[bot])
+
+
 2026-11-12, Version 8.0.5
 =========================
 
